@@ -1,0 +1,5 @@
+{
+  "name": "Node.js Guided Exercises",
+  "description": "An interactive web application that provides guided exercises for learning basic Node.js concepts, including creating a server, file system operations, and using external packages.",
+  "requestFramePermissions": []
+}
